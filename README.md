@@ -40,6 +40,7 @@
 | [1512-number-of-good-pairs](https://github.com/pendemganeswari-droid/leetcode/tree/master/1512-number-of-good-pairs) |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/pendemganeswari-droid/leetcode/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1991-find-the-middle-index-in-array](https://github.com/pendemganeswari-droid/leetcode/tree/master/1991-find-the-middle-index-in-array) |
+| [1992-find-all-groups-of-farmland](https://github.com/pendemganeswari-droid/leetcode/tree/master/1992-find-all-groups-of-farmland) |
 | [2001-number-of-pairs-of-interchangeable-rectangles](https://github.com/pendemganeswari-droid/leetcode/tree/master/2001-number-of-pairs-of-interchangeable-rectangles) |
 | [2446-determine-if-two-events-have-conflict](https://github.com/pendemganeswari-droid/leetcode/tree/master/2446-determine-if-two-events-have-conflict) |
 ## Two Pointers
@@ -63,11 +64,13 @@
 | ------- |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/pendemganeswari-droid/leetcode/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0200-number-of-islands](https://github.com/pendemganeswari-droid/leetcode/tree/master/0200-number-of-islands) |
+| [1992-find-all-groups-of-farmland](https://github.com/pendemganeswari-droid/leetcode/tree/master/1992-find-all-groups-of-farmland) |
 ## Breadth-First Search
 |  |
 | ------- |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/pendemganeswari-droid/leetcode/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0200-number-of-islands](https://github.com/pendemganeswari-droid/leetcode/tree/master/0200-number-of-islands) |
+| [1992-find-all-groups-of-farmland](https://github.com/pendemganeswari-droid/leetcode/tree/master/1992-find-all-groups-of-farmland) |
 ## Binary Tree
 |  |
 | ------- |
@@ -85,6 +88,7 @@
 | [0036-valid-sudoku](https://github.com/pendemganeswari-droid/leetcode/tree/master/0036-valid-sudoku) |
 | [0200-number-of-islands](https://github.com/pendemganeswari-droid/leetcode/tree/master/0200-number-of-islands) |
 | [0498-diagonal-traverse](https://github.com/pendemganeswari-droid/leetcode/tree/master/0498-diagonal-traverse) |
+| [1992-find-all-groups-of-farmland](https://github.com/pendemganeswari-droid/leetcode/tree/master/1992-find-all-groups-of-farmland) |
 ## Simulation
 |  |
 | ------- |
