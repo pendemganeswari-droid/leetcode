@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0176-second-highest-salary](https://github.com/pendemganeswari-droid/leetcode/tree/master/0176-second-highest-salary) |
+| [0177-nth-highest-salary](https://github.com/pendemganeswari-droid/leetcode/tree/master/0177-nth-highest-salary) |
 | [0197-rising-temperature](https://github.com/pendemganeswari-droid/leetcode/tree/master/0197-rising-temperature) |
 | [0577-employee-bonus](https://github.com/pendemganeswari-droid/leetcode/tree/master/0577-employee-bonus) |
 | [0584-find-customer-referee](https://github.com/pendemganeswari-droid/leetcode/tree/master/0584-find-customer-referee) |
