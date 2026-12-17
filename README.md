@@ -23,6 +23,7 @@
 | [0075-sort-colors](https://github.com/pendemganeswari-droid/leetcode/tree/master/0075-sort-colors) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/pendemganeswari-droid/leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0134-gas-station](https://github.com/pendemganeswari-droid/leetcode/tree/master/0134-gas-station) |
+| [0169-majority-element](https://github.com/pendemganeswari-droid/leetcode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/pendemganeswari-droid/leetcode/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/pendemganeswari-droid/leetcode/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/pendemganeswari-droid/leetcode/tree/master/0200-number-of-islands) |
@@ -105,6 +106,7 @@
 | [0013-roman-to-integer](https://github.com/pendemganeswari-droid/leetcode/tree/master/0013-roman-to-integer) |
 | [0036-valid-sudoku](https://github.com/pendemganeswari-droid/leetcode/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/pendemganeswari-droid/leetcode/tree/master/0049-group-anagrams) |
+| [0169-majority-element](https://github.com/pendemganeswari-droid/leetcode/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/pendemganeswari-droid/leetcode/tree/master/0242-valid-anagram) |
 | [0451-sort-characters-by-frequency](https://github.com/pendemganeswari-droid/leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [1512-number-of-good-pairs](https://github.com/pendemganeswari-droid/leetcode/tree/master/1512-number-of-good-pairs) |
@@ -171,6 +173,7 @@
 | [0049-group-anagrams](https://github.com/pendemganeswari-droid/leetcode/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/pendemganeswari-droid/leetcode/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/pendemganeswari-droid/leetcode/tree/master/0075-sort-colors) |
+| [0169-majority-element](https://github.com/pendemganeswari-droid/leetcode/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/pendemganeswari-droid/leetcode/tree/master/0242-valid-anagram) |
 | [0435-non-overlapping-intervals](https://github.com/pendemganeswari-droid/leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0451-sort-characters-by-frequency](https://github.com/pendemganeswari-droid/leetcode/tree/master/0451-sort-characters-by-frequency) |
@@ -180,6 +183,7 @@
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/pendemganeswari-droid/leetcode/tree/master/0053-maximum-subarray) |
+| [0169-majority-element](https://github.com/pendemganeswari-droid/leetcode/tree/master/0169-majority-element) |
 | [0912-sort-an-array](https://github.com/pendemganeswari-droid/leetcode/tree/master/0912-sort-an-array) |
 ## Greedy
 |  |
@@ -217,6 +221,7 @@
 ## Counting Sort
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/pendemganeswari-droid/leetcode/tree/master/0169-majority-element) |
 | [0451-sort-characters-by-frequency](https://github.com/pendemganeswari-droid/leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0912-sort-an-array](https://github.com/pendemganeswari-droid/leetcode/tree/master/0912-sort-an-array) |
 | [1512-number-of-good-pairs](https://github.com/pendemganeswari-droid/leetcode/tree/master/1512-number-of-good-pairs) |
@@ -230,4 +235,8 @@
 |  |
 | ------- |
 | [1004-max-consecutive-ones-iii](https://github.com/pendemganeswari-droid/leetcode/tree/master/1004-max-consecutive-ones-iii) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/pendemganeswari-droid/leetcode/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
