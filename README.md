@@ -59,6 +59,7 @@
 |  |
 | ------- |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/pendemganeswari-droid/leetcode/tree/master/0116-populating-next-right-pointers-in-each-node) |
+| [0146-lru-cache](https://github.com/pendemganeswari-droid/leetcode/tree/master/0146-lru-cache) |
 ## Tree
 |  |
 | ------- |
@@ -108,6 +109,7 @@
 | [0013-roman-to-integer](https://github.com/pendemganeswari-droid/leetcode/tree/master/0013-roman-to-integer) |
 | [0036-valid-sudoku](https://github.com/pendemganeswari-droid/leetcode/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/pendemganeswari-droid/leetcode/tree/master/0049-group-anagrams) |
+| [0146-lru-cache](https://github.com/pendemganeswari-droid/leetcode/tree/master/0146-lru-cache) |
 | [0169-majority-element](https://github.com/pendemganeswari-droid/leetcode/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/pendemganeswari-droid/leetcode/tree/master/0242-valid-anagram) |
 | [0451-sort-characters-by-frequency](https://github.com/pendemganeswari-droid/leetcode/tree/master/0451-sort-characters-by-frequency) |
@@ -241,4 +243,12 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/pendemganeswari-droid/leetcode/tree/master/0169-majority-element) |
+## Design
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/pendemganeswari-droid/leetcode/tree/master/0146-lru-cache) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/pendemganeswari-droid/leetcode/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
