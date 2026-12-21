@@ -36,6 +36,7 @@
 | [0498-diagonal-traverse](https://github.com/pendemganeswari-droid/leetcode/tree/master/0498-diagonal-traverse) |
 | [0643-maximum-average-subarray-i](https://github.com/pendemganeswari-droid/leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [0724-find-pivot-index](https://github.com/pendemganeswari-droid/leetcode/tree/master/0724-find-pivot-index) |
+| [0739-daily-temperatures](https://github.com/pendemganeswari-droid/leetcode/tree/master/0739-daily-temperatures) |
 | [0896-monotonic-array](https://github.com/pendemganeswari-droid/leetcode/tree/master/0896-monotonic-array) |
 | [0912-sort-an-array](https://github.com/pendemganeswari-droid/leetcode/tree/master/0912-sort-an-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/pendemganeswari-droid/leetcode/tree/master/1004-max-consecutive-ones-iii) |
@@ -253,4 +254,12 @@
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/pendemganeswari-droid/leetcode/tree/master/0146-lru-cache) |
+## Stack
+|  |
+| ------- |
+| [0739-daily-temperatures](https://github.com/pendemganeswari-droid/leetcode/tree/master/0739-daily-temperatures) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0739-daily-temperatures](https://github.com/pendemganeswari-droid/leetcode/tree/master/0739-daily-temperatures) |
 <!---LeetCode Topics End-->
