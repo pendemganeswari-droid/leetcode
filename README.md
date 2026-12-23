@@ -38,6 +38,7 @@
 | [0643-maximum-average-subarray-i](https://github.com/pendemganeswari-droid/leetcode/tree/master/0643-maximum-average-subarray-i) |
 | [0724-find-pivot-index](https://github.com/pendemganeswari-droid/leetcode/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/pendemganeswari-droid/leetcode/tree/master/0739-daily-temperatures) |
+| [0748-shortest-completing-word](https://github.com/pendemganeswari-droid/leetcode/tree/master/0748-shortest-completing-word) |
 | [0896-monotonic-array](https://github.com/pendemganeswari-droid/leetcode/tree/master/0896-monotonic-array) |
 | [0912-sort-an-array](https://github.com/pendemganeswari-droid/leetcode/tree/master/0912-sort-an-array) |
 | [1004-max-consecutive-ones-iii](https://github.com/pendemganeswari-droid/leetcode/tree/master/1004-max-consecutive-ones-iii) |
@@ -117,6 +118,7 @@
 | [0242-valid-anagram](https://github.com/pendemganeswari-droid/leetcode/tree/master/0242-valid-anagram) |
 | [0451-sort-characters-by-frequency](https://github.com/pendemganeswari-droid/leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0560-subarray-sum-equals-k](https://github.com/pendemganeswari-droid/leetcode/tree/master/0560-subarray-sum-equals-k) |
+| [0748-shortest-completing-word](https://github.com/pendemganeswari-droid/leetcode/tree/master/0748-shortest-completing-word) |
 | [1512-number-of-good-pairs](https://github.com/pendemganeswari-droid/leetcode/tree/master/1512-number-of-good-pairs) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/pendemganeswari-droid/leetcode/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2001-number-of-pairs-of-interchangeable-rectangles](https://github.com/pendemganeswari-droid/leetcode/tree/master/2001-number-of-pairs-of-interchangeable-rectangles) |
@@ -170,6 +172,7 @@
 | [0242-valid-anagram](https://github.com/pendemganeswari-droid/leetcode/tree/master/0242-valid-anagram) |
 | [0345-reverse-vowels-of-a-string](https://github.com/pendemganeswari-droid/leetcode/tree/master/0345-reverse-vowels-of-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/pendemganeswari-droid/leetcode/tree/master/0451-sort-characters-by-frequency) |
+| [0748-shortest-completing-word](https://github.com/pendemganeswari-droid/leetcode/tree/master/0748-shortest-completing-word) |
 | [0796-rotate-string](https://github.com/pendemganeswari-droid/leetcode/tree/master/0796-rotate-string) |
 | [1832-check-if-the-sentence-is-pangram](https://github.com/pendemganeswari-droid/leetcode/tree/master/1832-check-if-the-sentence-is-pangram) |
 | [2446-determine-if-two-events-have-conflict](https://github.com/pendemganeswari-droid/leetcode/tree/master/2446-determine-if-two-events-have-conflict) |
