@@ -30,6 +30,7 @@
 | [0200-number-of-islands](https://github.com/pendemganeswari-droid/leetcode/tree/master/0200-number-of-islands) |
 | [0204-count-primes](https://github.com/pendemganeswari-droid/leetcode/tree/master/0204-count-primes) |
 | [0238-product-of-array-except-self](https://github.com/pendemganeswari-droid/leetcode/tree/master/0238-product-of-array-except-self) |
+| [0268-missing-number](https://github.com/pendemganeswari-droid/leetcode/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/pendemganeswari-droid/leetcode/tree/master/0283-move-zeroes) |
 | [0435-non-overlapping-intervals](https://github.com/pendemganeswari-droid/leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/pendemganeswari-droid/leetcode/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
@@ -121,6 +122,7 @@
 | [0146-lru-cache](https://github.com/pendemganeswari-droid/leetcode/tree/master/0146-lru-cache) |
 | [0169-majority-element](https://github.com/pendemganeswari-droid/leetcode/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/pendemganeswari-droid/leetcode/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/pendemganeswari-droid/leetcode/tree/master/0268-missing-number) |
 | [0451-sort-characters-by-frequency](https://github.com/pendemganeswari-droid/leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0560-subarray-sum-equals-k](https://github.com/pendemganeswari-droid/leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0748-shortest-completing-word](https://github.com/pendemganeswari-droid/leetcode/tree/master/0748-shortest-completing-word) |
@@ -135,6 +137,7 @@
 | [0013-roman-to-integer](https://github.com/pendemganeswari-droid/leetcode/tree/master/0013-roman-to-integer) |
 | [0189-rotate-array](https://github.com/pendemganeswari-droid/leetcode/tree/master/0189-rotate-array) |
 | [0204-count-primes](https://github.com/pendemganeswari-droid/leetcode/tree/master/0204-count-primes) |
+| [0268-missing-number](https://github.com/pendemganeswari-droid/leetcode/tree/master/0268-missing-number) |
 | [1512-number-of-good-pairs](https://github.com/pendemganeswari-droid/leetcode/tree/master/1512-number-of-good-pairs) |
 | [2001-number-of-pairs-of-interchangeable-rectangles](https://github.com/pendemganeswari-droid/leetcode/tree/master/2001-number-of-pairs-of-interchangeable-rectangles) |
 ## Enumeration
@@ -193,6 +196,7 @@
 | [0075-sort-colors](https://github.com/pendemganeswari-droid/leetcode/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/pendemganeswari-droid/leetcode/tree/master/0169-majority-element) |
 | [0242-valid-anagram](https://github.com/pendemganeswari-droid/leetcode/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/pendemganeswari-droid/leetcode/tree/master/0268-missing-number) |
 | [0435-non-overlapping-intervals](https://github.com/pendemganeswari-droid/leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0451-sort-characters-by-frequency](https://github.com/pendemganeswari-droid/leetcode/tree/master/0451-sort-characters-by-frequency) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/pendemganeswari-droid/leetcode/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
@@ -252,6 +256,7 @@
 ## Binary Search
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/pendemganeswari-droid/leetcode/tree/master/0268-missing-number) |
 | [1004-max-consecutive-ones-iii](https://github.com/pendemganeswari-droid/leetcode/tree/master/1004-max-consecutive-ones-iii) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
@@ -286,4 +291,8 @@
 |  |
 | ------- |
 | [0207-course-schedule](https://github.com/pendemganeswari-droid/leetcode/tree/master/0207-course-schedule) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0268-missing-number](https://github.com/pendemganeswari-droid/leetcode/tree/master/0268-missing-number) |
 <!---LeetCode Topics End-->
